@@ -1,0 +1,133 @@
+- Đóa Sen Rơi Và Chấp Niệm Buông Xả
+- Chiếc Cốc Rỗng Và Sự Ngạo Mạn
+- Đốm Lửa Sân Giận Và Rừng Công Đức
+- Chú Rùa Mù Và Cơ Duyên Làm Người
+- Bóng Trăng Đáy Nước Và Ảo Ảnh Nhân Sinh
+- Mặt Hồ Phẳng Lặng Và Tấm Gương Tâm
+- Hương Thơm Ngược Gió Của Đức Hạnh
+- Ranh Giới Sinh Tử Và Hơi Thở Hiện Tại
+- Viên Ngọc Trong Chéo Áo Và Phú Quý Tự Tâm
+- Gió Động Cờ Bay Hay Tâm Người Lay Động
+- Pho Tượng Đất Sét Và Vàng Ròng Tự Tâm
+- Dòng Nước Qua Tay Và Chấp Niệm Sở Hữu
+- Mây Đen Che Nguyệt Và Chân Tâm Thanh Tịnh
+- Tiếng Vọng Vách Núi Và Luật Nhân Quả
+- Nắm Cát Trong Tay Và Sự Níu Kéo
+- Ngón Tay Chỉ Trăng Và Chân Lý Giác Ngộ
+- Đóa Sen Trong Bùn Và Giá Trị Nghịch Cảnh
+- Khắc Hận Trên Đá Và Viết Lên Cát Trắng
+- Hoa Đang Nở Và Nỗi Sợ Héo Úa
+- Kho Phước Báu Và Hạt Mầm Nhân Quả
+- Chiếc Lồng Chim Và Chân Tâm Tự Do
+- Hương Trà Chánh Niệm Và Khoảnh Khắc Hiện Tại
+- Hòn Than Đỏ Rực Và Đôi Bàn Tay Bỏng
+- Ném Cát Ngược Gió Và Quả Báo Hại Người
+- Bát Nước Hắt Đi Và Sức Mạnh Khẩu Nghiệp
+- Thổi Tắt Nến Người Khác Và Bài Học Đố Kỵ
+- Nắm Chặt Mảnh Vỡ Trà Bằng Ngọc
+- Con Khỉ Tham Lam Nắm Chặt Hạt Dẻ
+- Cứu Bọ Cạp Đuối Nước Và Lòng Từ Bi
+- Cây Thông Cây Trúc Và Bệnh So Sánh
+- Đạo Đức Kinh: Sức Mạnh Của Nước Và Triết Lý Nhu Hòa
+- Chén Trà Đầy Tràn Và Đạo Lý Sống Tri Túc Biết Đủ
+- Câu Chuyện Hai Mũi Tên Và Sự Dằn Vặt Tự Tâm
+- Bài Học Về Chiếc Thuyền Không Và Sự Vô Ngã
+- Hạnh Bồ Tát Và Đạo Lý Con Đò Qua Sông | Camera: Low angle -> Panning -> Close-up -> Over-the-shoulder -> Dolly-in -> Extreme Close-up -> High angle -> Wide shot -> Dolly-out
+- Tứ Diệu Đế Và Chiếc Gai Vô Minh | Camera: High angle -> Wide shot -> Dolly-in -> Close-up -> Over-the-shoulder -> Extreme Close-up -> Low angle -> Slow panning -> Wide shot
+- Thập Nhị Nhân Duyên Và Tràng Hạt Vô Minh | Camera: Slow panning -> Over-the-shoulder -> Close-up -> Extreme Close-up -> Dolly-out -> Low angle -> Dolly-in -> High angle -> Wide shot
+- Lòng Từ Bi Và Bóng Mát Cổ Thụ | Camera: Slow panning -> Wide shot -> Dutch angle -> Slow Dolly-in -> Tracking shot -> Extreme Close-up -> High angle -> Low angle -> Slow Dolly-out
+- Chữ Tùy Duyên Bị Hiểu Lầm Sự Thật Về Buông Bỏ | Camera: Slow panning -> High angle -> Dutch angle -> Slow Dolly-in -> Tracking shot -> Extreme Close-up -> Low angle -> Wide shot -> Slow Dolly-out
+- Nguồn Gốc Khổ Đau Và Sự Thật Về Kỳ Vọng | Camera: Tracking shot -> Low angle -> High angle -> Extreme Close-up -> Dutch angle -> Slow Dolly-in -> Slow panning -> Wide shot
+- Áp Lực Đồng Lứa Và Mùa Hoa Của Sự Thành Công | Camera: Slow Dolly-out -> Dutch angle -> Tracking shot -> Slow panning -> High angle -> Extreme Close-up -> Low angle -> Slow Dolly-in -> Wide shot
+- Nỗi Cô Đơn Trong Thế Giới Phẳng | Camera: Slow Dolly-in -> Low angle -> High angle -> Tracking shot -> Dutch angle -> Slow Dolly-out -> Extreme Close-up -> Slow panning -> Wide shot
+- Chữa Lành Những Tổn Thương Quá Khứ | Camera: High angle -> Tracking shot -> Extreme Close-up -> Low angle -> Slow panning -> Dutch angle -> Slow Dolly-in -> Slow Dolly-out -> Wide shot
+- Luật Nhân Quả Sự Thật Về Trừng Phạt | Camera: Low angle -> Extreme Close-up -> Slow Dolly-out -> High angle -> Tracking shot -> Dutch angle -> Slow panning -> Slow Dolly-in -> Wide shot
+- Giải Mã Chữ Duyên Tại Sao Hiền Lành Vẫn Gặp Nạn | Camera: High angle -> Dutch angle -> Slow Dolly-in -> Tracking shot -> Low angle -> Extreme Close-up -> Slow panning -> Slow Dolly-out -> Wide shot
+- Sự Thật Về May Mắn Và Xui Xẻo Của Lăng Kính Phật | Camera: Slow panning -> Low angle -> Tracking shot -> Extreme Close-up -> High angle -> Slow Dolly-out -> Dutch angle -> Slow Dolly-in -> Wide shot
+- Sự Thật Về Chữ Ái Và Cái Bẫy Sở Hữu | Camera: Tracking shot -> Extreme Close-up -> Slow Dolly-out -> Low angle -> Slow panning -> High angle -> Dutch angle -> Slow Dolly-in -> Wide shot
+- Giao Tiếp Không Tổn Thương 3 Cánh Cửa Khẩu Nghiệp | Camera: Dutch angle -> High angle -> Tracking shot -> Extreme Close-up -> Slow Dolly-in -> Low angle -> Slow panning -> Slow Dolly-out -> Wide shot
+- Sự Thật Về Đạo Hiếu Làm Thế Nào Cho Đúng Đạo | Camera: Low angle -> Extreme Close-up -> Tracking shot -> High angle -> Slow Dolly-out -> Dutch angle -> Slow panning -> Slow Dolly-in -> Wide shot
+- Sự Thật Về Tiền Bạc Kẻ Thù Hay Phương Tiện | Camera: Slow panning -> High angle -> Extreme Close-up -> Tracking shot -> Dutch angle -> Slow Dolly-out -> Low angle -> Slow Dolly-in -> Wide shot
+- Sức Mạnh Thệ Nguyện Và Đại Nguyện 3 Bát Cơm
+- Tập Đế – Cội Rễ Của Mọi Bi Kịch Nằm Ở Đâu? | Camera: Dutch angle -> Low angle shot -> Slow Dolly-out -> High angle shot -> Slow Dolly-in -> Extreme Close-up shot -> Tracking shot -> Slow panning -> Wide shot -> Slow Dolly-in
+- Diệt Đế & Đạo Đế – Sự Bình An Luôn Có Sẵn | Camera: High angle shot -> Extreme Close-up shot -> Slow Dolly-out -> Low angle shot -> Slow panning -> Dutch angle -> Slow Dolly-in -> Tracking shot -> Wide shot
+- Bát Chánh Đạo (Phần 1): Chánh Kiến – Nhìn Đời Bằng Đôi Mắt Tỉnh Táo | Camera: Slow Dolly-in -> Low angle shot -> Extreme Close-up shot -> Dutch angle -> Slow panning -> High angle shot -> Tracking shot -> Slow Dolly-out
+- Bát Chánh Đạo (Phần 1): Chánh Kiến – Nhìn Đời Bằng Đôi Mắt Tỉnh Táo (Bản 2) | Camera: Wide shot -> Dutch angle -> Slow Dolly-in -> High angle shot -> Low angle shot -> Slow panning -> Tracking shot -> Slow Dolly-out -> Extreme Close-up shot
+- Bát Chánh Đạo (Phần 2): Chánh Tư Duy – Dọn Dẹp Rác Trong Tâm Trí | Camera: Low angle shot -> Extreme Close-up shot -> Slow Dolly-in -> Dutch angle -> High angle shot -> Slow panning -> Wide shot -> Tracking shot -> Slow Dolly-in -> Slow Dolly-out
+- Bát Chánh Đạo: Chánh Ngữ – Sức Mạnh Kiến Tạo Của Lời Nói | Camera: Wide shot -> Dutch angle -> Slow Dolly-in -> High angle shot -> Low angle shot -> Slow panning -> Tracking shot -> Slow Dolly-out -> Extreme Close-up shot
+- Bát Chánh Đạo: Chánh Ngữ – Sức Mạnh Kiến Tạo Của Lời Nói (Bản 2) | Camera: Dutch angle -> Slow Dolly-in -> High angle shot -> Extreme Close-up shot -> Low angle shot -> Tracking shot -> Slow panning -> Slow Dolly-out
+- Bát Chánh Đạo (Phần 4): Chánh Nghiệp – Hành Động Bảo Vệ Thân Tâm | Camera: Wide shot -> Low angle shot -> Slow Dolly-in -> High angle shot -> Dutch angle -> Slow panning -> Tracking shot -> Slow Dolly-out -> Extreme Close-up shot
+- Bát Chánh Đạo: Chánh Mạng – Kiếm Sống Trong Danh Dự | Camera: Low angle shot -> Extreme Close-up shot -> Slow Dolly-in -> Dutch angle -> High angle shot -> Slow panning -> Wide shot -> Tracking shot -> Slow Dolly-out
+- Bát Chánh Đạo (Phần 6): Chánh Tinh Tấn – Nỗ Lực Đúng Cách | Camera: Wide shot -> Dutch angle -> Slow Dolly-in -> High angle shot -> Low angle shot -> Slow panning -> Tracking shot -> Slow Dolly-in -> Slow Dolly-out -> Extreme Close-up shot
+- Vô Ngã – Cái "Tôi" Có Thực Sự Tồn Tại? | Camera: High angle shot -> Slow Dolly-out -> Extreme Close-up shot -> Wide shot -> Dutch angle -> Low angle shot -> Tracking shot -> Slow Dolly-in -> Slow panning -> Wide shot
+- Vì Sao Hiểu Về "Vô Ngã" Lại Giúp Ta Bớt Tổn Thương? | Camera: Low angle shot -> Tracking shot -> Slow Dolly-in -> Extreme Close-up shot -> Slow Dolly-out -> Slow panning -> Dutch angle -> High angle shot -> Wide shot -> Slow Dolly-in
+- Nghiệp (Karma) – Cơ Chế Vận Hành Của Bản Ghi Năng Lượng | Camera: Dutch angle -> High angle shot -> Slow Dolly-out -> Wide shot -> Extreme Close-up shot -> Slow Dolly-in -> Low angle shot -> Slow panning -> Tracking shot -> Wide shot
+- Biệt Nghiệp Và Đồng Nghiệp – Vì Sao Chúng Ta Gặp Nhau? | Camera: Wide shot -> Slow Dolly-in -> Low angle shot -> Slow panning -> High angle shot -> Dutch angle -> Extreme Close-up shot -> Slow Dolly-out -> Tracking shot -> Slow Dolly-in
+- Luân Hồi (Samsara) dưới Góc Nhìn Tiến Hóa Của Tâm Thức | Camera: Extreme Close-up shot -> Slow panning -> Dutch angle -> High angle shot -> Slow Dolly-in -> Wide shot -> Low angle shot -> Tracking shot -> Slow Dolly-out -> Wide shot
+- Nghệ Thuật Chuyển Hóa Cơn Giận Ngay Lập Tức | Camera: Slow Dolly-out -> Low angle shot -> Slow panning -> Tracking shot -> High angle shot -> Extreme Close-up shot -> Slow Dolly-in -> Dutch angle -> Wide shot -> Slow Dolly-in
+- Tham Dục – Khi Tâm Trí Luôn Đòi Hỏi Nhiều Hơn | Camera: Dutch angle -> Wide shot -> High angle shot -> Extreme Close-up shot -> Low angle shot -> Slow Dolly-out -> Tracking shot -> Slow Dolly-in -> Slow panning -> Wide shot
+- Sân Hận – Ngọn Lửa Thiêu Rụi Rừng Công Đức | Camera: Low angle shot -> Slow Dolly-in -> Extreme Close-up shot -> Tracking shot -> High angle shot -> Dutch angle -> Slow Dolly-out -> Wide shot -> Slow panning -> Wide shot
+- Liều Thuốc Cho Lòng Đố Kỵ Và Cạnh Tranh Độc Hại | Camera: Slow panning -> High angle shot -> Extreme Close-up shot -> Low angle shot -> Slow Dolly-out -> Dutch angle -> Tracking shot -> Slow Dolly-in -> Wide shot -> Slow Dolly-in
+- Đối Diện Với Nỗi Sợ Lớn Nhất: Cái Chết | Camera: High angle shot -> Slow panning -> Low angle shot -> Slow Dolly-in -> Dutch angle -> Tracking shot -> Extreme Close-up shot -> Wide shot -> Slow Dolly-out -> High angle shot
+- Mười Hai Nhân Duyên – Vòng Xích Trói Buộc Con Người Trong Luân Hồi | Camera: Dutch angle -> Slow Dolly-out -> Wide shot -> Extreme Close-up shot -> Slow panning -> Low angle shot -> Slow Dolly-in -> High angle shot -> Tracking shot -> Wide shot
+- Quy Luật "Thành, Trụ, Hoại, Diệt" – Khi Mọi Thứ Sụp Đổ | Camera: Low angle shot -> Tracking shot -> Slow Dolly-in -> Dutch angle -> High angle shot -> Extreme Close-up shot -> Slow panning -> Slow Dolly-out -> Wide shot -> Slow Dolly-in
+- Chấp Nhận Thực Tại – Bước Đầu Tiên Để Ngừng Rò Rỉ Năng Lượng | Camera: High angle shot -> Slow panning -> Extreme Close-up shot -> Wide shot -> Low angle shot -> Dutch angle -> Tracking shot -> Slow Dolly-in -> High angle shot -> Slow Dolly-out
+- Đối Diện Với Bệnh Tật Bằng Cái Tâm Bình Thản | Camera: Slow Dolly-in -> Dutch angle -> Low angle shot -> Slow Dolly-out -> Slow panning -> Tracking shot -> Wide shot -> Extreme Close-up shot -> Low angle shot -> High angle shot
+- Sự Cô Độc Trong Nghịch Cảnh – Nơi Tôi Luyện Bản Lĩnh Bồ Đề | Camera: Wide shot -> Tracking shot -> Dutch angle -> Low angle shot -> High angle shot -> Slow Dolly-in -> Extreme Close-up shot -> Slow panning -> Slow Dolly-out -> Dutch angle
+- Nghệ Thuật Chuyển Hóa Nghịch Cảnh Thành Phước Báu (Trầm Hương Sinh Từ Vết Thương) | Camera: High angle shot -> Slow Dolly-out -> Slow panning -> Extreme Close-up shot -> Wide shot -> Dutch angle -> Low angle shot -> Tracking shot -> Slow Dolly-in -> Low angle shot
+- Tâm Nhẫn Nhục – Không Phải Nhẫn Nhịn Mà Là Chứa Đựng | Camera: Slow Dolly-in -> Low angle shot -> Wide shot -> Slow Dolly-out -> Dutch angle -> Slow panning -> High angle shot -> Extreme Close-up shot -> Tracking shot -> Slow Dolly-in
+- Sức Mạng Của Lòng Biết Ơn Ngược (Biết Ơn Kẻ Thù Và Nghịch Cảnh) | Camera: High angle shot -> Slow Dolly-out -> Low angle shot -> Slow panning -> Dutch angle -> Extreme Close-up shot -> Tracking shot -> Slow Dolly-in -> Wide shot
+- Chuyển Dịch Tần Số Năng Lượng Từ "Nạn Nhân" Sang "Người Kiến Tạo" | Camera: Low angle shot -> Wide shot -> Slow Dolly-out -> Tracking shot -> Extreme Close-up shot -> High angle shot -> Dutch angle -> Slow panning
+- Nghệ Thuật Tha Thứ Để Giải Thoát Cho Chính Mình | Camera: Extreme Close-up shot -> Wide shot -> Slow Dolly-in -> Low angle shot -> Dutch angle -> High angle shot -> Slow panning -> Slow Dolly-out -> Tracking shot -> Extreme Close-up shot -> Wide shot
+- Sự Nguy Hiểm Của "Cái Bẫy Kiêu Mạn" Khi Có Chút Kiến Thức | Camera: Slow panning -> Dutch angle -> Low angle shot -> Extreme Close-up shot -> Wide shot -> Slow Dolly-out -> High angle shot -> Slow Dolly-in -> Tracking shot
+- Thấu Hiểu Quy Luật "Được – Mất, Khen – Chê" (Bát Phong Bất Động) | Camera: High angle shot -> Low angle shot -> Dutch angle -> Wide shot -> Slow Dolly-in -> Extreme Close-up shot -> Slow Dolly-out -> Slow panning -> Tracking shot -> Extreme Close-up shot -> Wide shot -> High angle shot
+- Vũ Trụ Đa Chiều Và Lục Đạo Luân Hồi | Camera: Side profile shot -> Dutch angle -> Wide shot -> Slow Dolly-in -> Low angle shot -> Extreme Close-up shot -> High angle shot
+- Nước Khen Mình Thấp – Đỉnh Cao Của Sự Hạ Mình (Đạo Đức Kinh) | Camera: Dutch angle -> Low angle shot -> Side profile shot -> Wide shot -> Slow Dolly-in -> Extreme Close-up shot -> High angle shot -> Slow Dolly-out -> Slow panning -> Tracking shot -> Wide shot
+- Cái Bẫy "Bản Ngã" Và Thói Ngạo Mạn Thầm Kín | Camera: Side profile shot -> Low angle shot -> Close-up shot -> Slow Dolly-in -> Wide shot -> Tracking shot -> Extreme Close-up shot -> Slow Dolly-out
+- Ngã Mạn Vi Tế - Khi Tu Tập Sinh Kiêu Ngạo | Camera: Wide shot -> Slow Dolly-in -> Low angle shot -> Tracking shot -> Side profile shot -> High angle shot -> Extreme Close-up shot -> Slow panning -> Slow Dolly-out
+- Lùi Để Tiến - Nghệ Thuật Nhường Hào Quang | Camera: Low angle shot -> Dutch angle -> High angle shot -> Slow Dolly-out -> Side profile shot -> Extreme Close-up shot -> Tracking shot -> Slow Dolly-in
+- Khôn Ngoan Như Kẻ Vụng Về - Sức Mạnh Của Im Lặng | Camera: Slow Dolly-in -> Dutch angle -> High angle shot -> Wide shot -> Side profile shot -> Low angle shot -> Extreme Close-up shot -> Slow panning -> Tracking shot -> Dutch angle -> Slow Dolly-out
+- Sức Mạnh Nhu Hòa - Răng Rụng Lưỡi Còn | Camera: Dutch angle -> Low angle shot -> Slow panning -> Side profile shot -> Extreme Close-up shot -> High angle shot -> Wide shot -> Slow Dolly-in -> Slow Dolly-out
+- Khử Vị Kỷ Nhận Vị Nhân - Bí Quyết Đắc Nhân Tâm | Camera: High angle shot -> Slow Dolly-out -> Low angle shot -> Tracking shot -> Side profile shot -> Dutch angle -> Extreme Close-up shot -> Slow Dolly-in
+- Nghệ Thuật Đón Nhận Lời Chê - Gương Soi Nghịch Cảnh | Camera: Low angle shot -> Slow panning -> High angle shot -> Wide shot -> Side profile shot -> Extreme Close-up shot -> Slow Dolly-in -> Tracking shot -> Dutch angle -> Slow Dolly-out -> Tracking shot
+- Trạng Thái Vô Tranh - Đỉnh Cao Của Bình An | Camera: Slow Dolly-out -> Dutch angle -> Low angle shot -> Tracking shot -> Side profile shot -> High angle shot -> Extreme Close-up shot -> Slow panning -> Slow Dolly-in
+- Lòng Nhẫn Nhục - Tha Thứ Để Giải Thoát | Camera: Low angle shot -> Slow panning -> Dutch angle -> High angle shot -> Side profile shot -> Extreme Close-up shot -> Wide shot -> Slow Dolly-out
+- Trở Về Phác Sơ - Đỉnh Cao Triết Lý | Camera: Wide shot -> Slow Dolly-in -> Low angle shot -> Dutch angle -> Side profile shot -> Extreme Close-up shot -> Slow Dolly-out
+- Sống Chậm Lại - Sự Tự Chủ Tối Thượng | Camera: Low angle shot -> Slow Dolly-out -> High angle shot -> Dutch angle -> Side profile shot -> Extreme Close-up shot -> Wide shot -> Slow Dolly-in -> Tracking shot
+- Kết Nối Tâm Hồn - Cái Bẫy Cô Đơn Thời Đại Số | Camera: Dutch angle -> Low angle shot -> Slow Dolly-in -> High angle shot -> Side profile shot -> Extreme Close-up shot -> Wide shot -> Slow Dolly-out
+- Nghiệp Thầm Kín - Những Vết Rạn Thân Tâm | Camera: Low angle shot -> Slow panning -> High angle shot -> Wide shot -> Side profile shot -> Extreme Close-up shot -> Slow Dolly-in
+- Nhân Quả Của Sự Vô Ơn - Ngọn Gió Thổi Bay Phước Báu | Camera: Wide shot -> Tracking shot -> Side profile shot -> Close-up shot -> Low angle shot -> Wide shot -> Dutch angle -> Slow Dolly-out -> Close-up shot -> Side profile shot -> Slow Dolly-out
+- Nghiệp Lực Và Trực Giác - Vì Sao Có Những Linh Cảm Chính Xác? | Camera: Low angle shot -> Slow panning -> High angle shot -> Side profile shot -> Extreme Close-up shot -> Slow Dolly-in -> Wide shot -> Side profile shot -> Slow Dolly-out
+- Đàn Ông Khí Chất Bản Lĩnh - Khí Chất Thật Sự Của Người Đàn Ông Bản Lĩnh | Camera: Wide shot -> Slow Dolly-in -> Close-up shot -> Side profile shot -> Low angle shot -> Slow panning -> Extreme Close-up shot -> Wide shot
+- Nhân Quả Việc Bố Thí Sai Cách | Camera: High angle shot -> Slow panning -> Side profile shot -> Low angle shot -> Dutch angle -> Extreme Close-up shot -> Tracking shot -> Slow Dolly-out
+- Chữ Đức Của Phụ Nữ | Camera: Wide shot -> Slow Dolly-in -> High angle shot -> Side profile shot -> Extreme Close-up shot -> Low angle shot -> Dutch angle -> Slow panning -> Slow Dolly-out
+- Sức Mạnh Của Một Ý Niệm Sám Hối | Camera: Tracking shot -> Side profile shot -> Low angle shot -> Close-up shot -> Slow Dolly-in -> Wide shot -> Dutch angle -> High angle shot
+- 5 Nỗi Khổ Riêng Biệt Của Phụ Nữ | Camera: Slow Dolly-in -> Side profile shot -> Low angle shot -> High angle shot -> Close-up shot -> Wide shot -> Dutch angle -> Slow panning -> Frontal shot
+- Sức Mạnh Của Nhẫn Nhục | Camera: Tracking shot -> Wide shot -> Low angle shot -> Close-up shot -> Dutch angle -> High angle shot -> Frontal shot
+- Tự Do Bằng Cách Tri Thiên Mệnh | Camera: Wide shot -> Slow Dolly-in -> Close-up shot -> Side profile shot -> Low angle shot -> Tracking shot -> High angle shot -> Slow Dolly-out -> Dutch angle -> Slow panning -> Frontal shot
+- Hãy Tha Thứ Cho Chính Mình | Camera: Low angle shot -> Wide shot -> Slow Dolly-in -> Side profile shot -> Close-up shot -> Dutch angle -> Slow panning -> Frontal shot
+- Có Nên Trả Đũa Người Hại Mình? | Camera: Tracking shot -> Side profile shot -> Low angle shot -> Close-up shot -> Dutch angle -> Wide shot -> Slow Dolly-in -> High angle shot -> Slow panning -> Frontal shot
+- Bản Chất Của Mọi Khổ Đau | Camera: Wide shot -> Dutch angle -> Close-up shot -> Low angle shot -> Tracking shot -> Side profile shot -> Slow Dolly-out -> Slow panning -> Frontal shot
+- Bản Chất Thật Của Tiền Tài | Camera: Tracking shot -> Slow Dolly-in -> Close-up shot -> Side profile shot -> Low angle shot -> High angle shot -> Wide shot -> Slow Dolly-out -> Slow panning -> Frontal shot
+- Chiếc Mặt Nạ Của Danh Vọng | Camera: Dutch angle -> Wide shot -> Tracking shot -> Slow Dolly-in -> Close-up shot -> Side profile shot -> Low angle shot -> High angle shot -> Slow Dolly-out -> Slow panning -> Frontal shot
+- Nghệ Thuật Biết Điểm Dừng | Camera: Tracking shot -> High angle shot -> Close-up shot -> Wide shot -> Side profile shot -> Slow Dolly-out -> Slow panning -> Frontal shot
+- Ngừng Đóng Vai Nạn Nhân | Camera: Wide shot -> Slow Dolly-in -> Close-up shot -> Side profile shot -> Low angle shot -> Tracking shot -> Dutch angle -> High angle shot -> Extreme Close-up shot -> Slow Dolly-out -> Slow panning -> Frontal shot
+- Thôi Đổ Lỗi Cho Hoàn Cảnh | Camera: Dutch angle -> Close-up shot -> Wide shot -> Low angle shot -> Tracking shot -> Side profile shot -> Slow Dolly-in -> Slow panning -> Frontal shot
+- Giải Mã Tâm Trí Tiêu Cực | Camera: Tracking shot -> High angle shot -> Close-up shot -> Wide shot -> Side profile shot -> Slow panning -> Frontal shot
+- Sức Mạnh Của Lòng Từ Bi | Camera: Wide shot -> Slow Dolly-in -> Close-up shot -> Side profile shot -> Low angle shot -> Tracking shot -> Dutch angle -> High angle shot -> Extreme Close-up shot -> Slow panning -> Frontal shot
+- Lựa Chọn Nghề Nghiệp Nuôi Sống Thân Tâm | Camera: Wide shot -> Slow Dolly-in -> Side profile shot -> Low angle shot -> Close-up shot -> High angle shot -> Frontal shot -> Tracking shot -> Slow panning
+- Ngăn Ngừa Và Cắt Đứt Hạt Giống Xấu | Camera: Tracking shot -> Dutch angle -> High angle shot -> Slow Dolly-out -> Side profile shot -> Low angle shot -> Wide shot -> Slow panning
+- Quán Chiếu Thân, Thọ, Tâm, Pháp | Camera: Wide shot -> Slow Dolly-in -> Close-up shot -> Tracking shot -> Low angle shot -> Side profile shot -> High angle shot -> Dutch angle -> Frontal shot -> Slow panning
+- Sự Thật Về Giới Luật Và Cái Bẫy Của Tự Do | Camera: Tracking shot -> Wide shot -> Slow Dolly-in -> High angle shot -> Slow panning -> Slow Dolly-out -> Low angle shot -> Dutch angle
+- Người Có Căn Tu Thường Phải Trải Qua Sự Mất Mát | Camera: Low angle shot -> Slow panning -> Dutch angle -> Slow Dolly-out -> High angle shot -> Tracking shot -> Wide shot -> Slow Dolly-in -> Tracking shot
+- Chánh Định – Trạng Thái Bình An Bất Động Trước Biến Động | Camera: Dutch angle -> Slow Dolly-in -> Side profile shot -> 3/4 frontal shot -> High angle shot -> Close-up shot -> Extreme Close-up shot -> Low angle shot -> Frontal shot
+- Bát Chánh Đạo Trong Giải Quyết Khủng Hoảng Đời Sống | Camera: Wide shot -> 3/4 frontal shot -> Low angle shot -> Slow Dolly-in -> Side profile shot -> Close-up shot -> Dutch angle -> High angle shot -> Slow Dolly-out -> Extreme Close-up shot -> Frontal shot
+- Trạng Thái Niết Bàn Ngay Trong Hiện Tại | Camera: Wide shot -> Close-up shot -> Low angle shot -> Slow Dolly-in -> Side profile shot -> High angle shot -> Slow Dolly-out -> Frontal shot
+- Khi Tâm Trở Thành Mặt Hồ Phẳng Lặng | Camera: Low angle shot -> Dutch angle -> Slow Dolly-in -> Side profile shot -> Close-up shot -> High angle shot -> Slow Dolly-out -> Tracking shot -> Frontal shot
+- Sức Mạnh Của Sự Buông Xả Tuyệt Đối (Xả Ly) | Camera: 3/4 frontal shot -> Wide shot -> Tracking shot -> Low angle shot -> Dutch angle -> Slow Dolly-in -> Side profile shot -> Extreme Close-up shot -> High angle shot -> Slow Dolly-out -> Frontal shot
+
+- Tự Do Nội Tại – Nơi Ngoại Cảnh Bất Lực | Camera: Frontal shot -> High angle shot -> 3/4 frontal shot -> Slow Dolly-out -> Dutch angle -> Tracking shot -> Low angle shot -> Slow panning
+- Biến Mỗi Biến Cố Thành Một Bước Tiến Trên Con Đường Đạo | Camera: Dutch angle shot -> Slow Dolly-in -> High angle shot -> Side profile shot -> Close-up shot -> Low angle shot -> Tracking shot -> Slow Dolly-out -> Frontal shot
+- Buông Xả Kỳ Vọng Trong Các Mối Quan Hệ | Camera: Slow Dolly-out -> High angle shot -> Frontal shot -> Dutch angle shot -> Close-up shot -> Low angle shot -> 3/4 frontal shot -> Slow Dolly-in
+- Vô Minh – Gốc Rễ Của Mọi Sai Lầm Và Ảo Tưởng | Camera: Wide shot -> 3/4 frontal shot -> Low angle shot -> Slow Dolly-in -> High angle shot -> Slow Dolly-out -> Dutch angle -> Slow panning -> Frontal shot
+- Cõi Địa Ngục (Naraka) – Bản Ngã Bị Giam Cầm Trong Sân Hận | Camera: Side profile shot -> Slow Dolly-in -> Dutch angle -> 3/4 frontal shot -> High angle shot -> Low angle shot -> Tracking shot -> Slow Dolly-out -> Frontal shot

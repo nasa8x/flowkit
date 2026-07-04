@@ -1,0 +1,33 @@
+# Lịch sử các chủ đề đã tạo
+- Lá rơi không vì gió cuốn, mà vì cây đã buông tay.
+- Nước càng trong càng không có cá, người càng xét nét càng cô độc.
+- Đừng cầu xin một cuộc đời dễ dàng, hãy cầu xin sức mạnh để chịu đựng giông bão.
+- Sự tĩnh lặng của ngọn núi trước bầy sói tru.
+- Kẻ thù lớn nhất không nằm ngoài gươm đao, mà nằm giữa hai vành tai.
+- Người ném bùn vào người khác, tay mình bẩn trước tiên.
+- Đóa sen nở giữa bùn lầy, không vì bùn mà bớt ngát hương.
+- Chạy thục mạng cả đời, cuối cùng lại quên mất mình đang đuổi theo cái gì.
+- Cái cốc rỗng mới có thể rót thêm trà.
+- Bức tranh hoàn mỹ nhất là bức tranh biết để lại khoảng trống.- Bóng trăng dưới nước có vớt cả đời cũng hoài công.
+- Mài gươm mười năm không màng danh lợi, rút gươm một lần định đoạt càn khôn.
+- Dòng sông không cự cãi với tảng đá, nó chọn cách chảy vòng qua.
+- Đừng sợ bóng tối bủa vây, hãy sợ ngọn đuốc trong tim mình đã tắt.
+- Rụng hết lá úa mùa đông, cây mới có sức đâm chồi mùa xuân.
+- Ném đá xuống giếng cạn, nghe tiếng vọng lại tưởng mình đã đo được độ sâu.
+- Càng bám chặt vào nhánh cây khô, càng run sợ trước gió mùa thu. Chịu buông tay, mới thấy mình có thể bay.
+- Cây tùng cắm rễ trên vách đá hứng chịu giông bão, không oán trách mà mượn sức gió để rễ cắm sâu hơn.
+- Sóng vỗ vào vách đá, vách đá không mòn mà sóng lại tan thành bọt trắng.
+- Cho đi một đóa hồng, bàn tay người tặng vẫn còn lưu lại hương thơm.
+- Con diều bay cao nhờ ngược gió, người trưởng thành nhờ gian truân.
+- Sự thật tàn nhẫn về bóng tối và ngọn lửa: Sự hoảng loạn tự thiêu rụi sinh lực.
+- Sự Thật Tàn Nhẫn: Kẻ Trắng Tay Lại Có Cả Bầu Trời
+- Càng Cố Nắm Giữ Sương Mù, Bàn Tay Càng Lạnh Lẽo
+- Kẻ thắng cuộc cãi vã, lại đánh mất nhiều nhất
+- Nắm Tro Tàn Của Quá Khứ: Sự Thật Về Buông Bỏ
+- Sự Thật Tàn Nhẫn: Khúc Gỗ Mục Nát Và Chấp Niệm Buông Bỏ
+- Kẻ Thù Thật Sự: Bóng Ma Trong Tâm Trí (Nhân vật: Thiền sư & Lữ khách)
+- Sự thật về thời gian và sự kiên nhẫn: Đóa hoa không nở vì bạn vội vã (Nhân vật: Thiền sư trẻ & Lão già vườn)
+- Duyên Hợp Duyên Tan
+- Duyên Khởi Tính Không: Chân Lý Về Sự Mất Mát
+- Sự Thật Tàn Nhẫn: Kẻ Cố Tìm Sự Hoàn Hảo Lại Là Kẻ Bất Hạnh Nhất
+- Sự Buông Bỏ

@@ -1,0 +1,27 @@
+# Lịch sử các chủ đề đã tạo
+- Bí quyết Kỷ tử và Táo đỏ dưỡng nhan, bổ thận.
+- Ngủ nhiều nhưng vẫn mệt mỏi: Sự thật về Khí hư và cách bấm huyệt.
+- Chân tay lạnh ngắt giữa mùa hè: Cảnh báo Dương hư.
+- Tóc rụng từng mảng: Hãy xem lại Thận (hắc kỷ tử đậu đen).
+- Hay cáu gắt, da sạm nám: Dấu hiệu Gan đang kêu cứu (Trà hoa cúc).
+- Ăn gì cũng không hấp thu: Phục hồi Đại tràng bằng Cháo Hoài Sơn.
+- Kinh nguyệt không đều, đau bụng: Ôn cung tán hàn bằng đường đen, gừng.
+- Bí quyết Trẻ mãi không già của Từ Hy Thái Hậu: Mát-xa Túc Tam Lý.
+- Mối liên hệ giữa stress công việc và chứng trào ngược dạ dày.
+- Tại sao canh dưỡng sinh ngũ sắc lại cân bằng năm tạng.
+- Hay hồi hộp, đánh trống ngực: An thần bằng trà Tâm Sen.
+- Phụ nữ sau sinh hay chóng mặt: Bài thuốc Tứ Vật Thang.
+- Hay quên tuổi 30: Dưỡng não bằng Long nhãn, Hạt sen.
+- Béo bệu, nhiều mồ hôi: Cơ địa Đàm Thấp và Trà Trần Bì.
+- Ngồi lâu bị tê rần hai chân: Đả thông Kinh Lạc bằng cách ngâm chân nước gừng và muối hạt.- Hơi thở có ác khí: Thực tích Tỳ vị và Trà Tam Vị (vỏ quýt, sơn tra, bạc hà).
+- Bí kíp ủ móng từ thảo mộc
+- Trị mồ hôi tay chân bằng lá lốt
+- Trị đau lưng mỏi gối bằng trà đậu đen đỗ trọng
+- Trị đau lưng mỏi gối do ngồi lâu
+- Cách khắc phục giải quyết nỗi buồn bứt rứt
+- Trị chứng đầu lưỡi hay bị lở đỏ
+- Bài thuốc trị quầng thâm mắt sâu
+- Trị chứng lòng bàn tay hay bị bong tróc da
+- Bài thuốc trị hắt hơi liên tục vào buổi sáng
+- Khắc phục tình trạng hay bị run tay do căng thẳng
+- Trị chứng đầy hơi khó tiêu do tiêu hóa yếu

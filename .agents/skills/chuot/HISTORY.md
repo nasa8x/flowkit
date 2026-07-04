@@ -1,0 +1,121 @@
+- Tuyệt chiêu "Giả vờ trúng số" để thử lòng con dâu
+- Bé Bông giải mã mật mã "Đi ăn lẩu đuôi bò"
+- Bé Bông và chiếc "Bong bóng màu sắc" trong ví bố
+- Khoảng cách giữa Mẹ chồng và Nàng dâu
+- Sự hữu hạn của thời gian và bổn phận làm con
+- Sự vô tâm của chồng và Trầm cảm sau sinh
+- Cơn nghiện "Chốt đơn" và Cái bẫy tiêu sản
+- [Nỗi Lo Nhan Sắc Và Cú Phá Hoại Thỏi Son Của Bé Bông]
+- [Bài Học Về Thứ Tự Ưu Tiên Và Chi Phí Đào Tạo Của Bé Bông]
+- [Báo Hiếu Thuật Toán Và Bản Cam Kết Trốn Học Của Bé Bông]
+- [Thuế Phu Thê Và Dự Án Tăng Ca Của Bé Bông]
+- Bản lĩnh "Sợ vợ" và Lằn ranh mười một giờ đêm
+- Chiếc cúp "Con dâu nhà người ta" và Bản lĩnh người phụ nữ
+- Khi "Con gái ruột" và "Con dâu" lên bàn cân
+- Tiêu chuẩn "Nữ công gia chánh" thời hiện đại
+- Bài học về sự thật và sự thẳng thắn
+- Bài học "Nêu gương" - Bố mẹ lười biếng bắt con chăm chỉ
+- Sức ép "Tài chính" và Chiếc ví trống rỗng của Bố
+- Lời nguyền "Con nhà người ta" và Bản sắc cá nhân
+- Chiến thần "Chốt đơn" xuyên màn đêm của Mẹ
+- Khi Con so sánh "Bố Mẹ nhà người ta"
+- Kinh nghiệm bốn mươi năm nấu ăn của Bà Nội
+- Bí quyết giữ gìn hạnh phúc gia đình
+- Bố rất giỏi thể thao
+- Khi con so sánh Bố Mẹ nhà người ta
+- Thuật thao túng thị giác và Chiếc ảnh nghìn like của Mẹ
+- Đòi tăng lương cho chức danh "Trợ lý nội trợ"
+- Thế nào là đạt đỉnh hả Bố
+- Động cơ của Bố
+- Muốn nhà mình có thêm thành viên mới
+- Bí quyết hôn nhân hạnh phúc (Trí nhớ ngắn hạn)
+- Món quà lớn nhất cuộc đời Bố (Dùng hết vận may)
+- Mua chồng mới cho Mẹ
+- Mẹ chồng thương Con dâu
+
+
+
+
+
+
+
+
+
+
+
+- Bố mắc sai lầm chứng tỏ bố là thiên tài
+- Sai lầm lớn nhất của mẹ là lấy bố
+- Hôn nhân là đích đến của marathon
+- Làm sếp không cần bằng cấp
+- Học từ sai lầm của người khác bằng cách quan sát bố
+- Đầu tư lỗ vốn vào Lương, gỡ gạc nhờ Trâm
+- Tiền và hạnh phúc: Tăng hạnh phúc là tăng lương
+- Giá trị của bố nằm ở cái ví tiền (Bà nội chê bố)
+- Đừng tranh luận logic với mẹ thực dụng (Ai mới là kẻ ngốc)
+- Thất bại là mẹ thành công (Gia phả nhà Lương)
+- Lương đóng vai trò quan trọng (Nhân viên vệ sinh)
+- Bí mật xét nghiệm ADN (Danh mục đầu tư lỗ vốn)
+- Chuột bỏ nhà ra đi (Tìm máy lạnh)
+- Kỷ niệm ngày cưới lãng mạn trong bóng tối (Tiền điện)
+- Nghi án ngoại tình (Chủ nợ theo đuổi)
+- Gia đình trúng số độc đắc (Ảo tưởng quảng cáo Facebook)
+- Lừa đảo qua điện thoại (Nhím gạ lừa đảo bắt bố mẹ)
+- Triết lý trốn việc nhà (Đùn đẩy rửa bát)
+- Hội chứng sợ vợ (Tu 9 kiếp)
+- Bí quyết hạ nhiệt mùa hè (Số dư lạnh toát)
+- Người vượng và Hung tinh khắc sinh khí (Thuyết Vượng - Khắc)
+- Đạo lý Mẹ chồng Nàng dâu và Cú lừa kinh tế (Cổ đông lớn nhất)
+- Vợ hỏi chồng nếu em bệnh già xấu đi (--style manhua)
+- Bố dạy con làm đàn ông: nhận lỗi nhanh hơn (--style manhua)
+- Sự thật đằng sau lời hứa ở bên mẹ mãi mãi
+- Bài Test Tình Bạn Kinh Điển Của Bố Lương
+- Bé Chuột Hủy Kèo Lấy Vợ Vì Sợ Vô Sản
+- Sự Thật Cay Đắng Nghề Làm Bố (Chuột nghỉ hưu non)
+- Bài Test Việc Nhà Và Tình Cha Con
+- Bé Chuột Báo Công An Bắt Bố Vì Tội Lừa Đảo
+- Làm người tốt
+- Tuổi thơ không điện thoại và sự thật phũ phàng về việc trả góp
+- [Chuột xin tiền tiêu vặt / Đàm phán lạm phát]
+- Bố Bị Con Trai Sa Thải Và Cú Quay Xe Khét Lẹt
+- Chuột tìm ý nghĩa cuộc đời (Trầm cảm vì hết pin iPad)
+- Chuột đi tìm bố mới
+- Chuột và những suy luận không ai đỡ nổi (Tiết kiệm điện)
+- Nhà Chuột lại có chuyện rồi! (Tội ác tày trời của Chuột)
+- Hôm nay Nhà Chuột không được yên (Sai lầm chiến lược của cuộc đời Bố)
+- Một ngày đầy sóng gió ở Nhà Chuột (Khởi Nghiệp Bằng Tivi Tám Chục Củ Của Mẹ)
+- [Nhà Chuột và tình huống khó đỡ]
+- [Bé Chuột khiến cả nhà cười ngất]- Không ai hiểu nổi bộ não của Chuột
+- [Bé Chuột Bỏ Nhà Đi Khởi Nghiệp Bằng Sổ Đỏ]
+- Mẹ Trâm bất lực toàn tập
+- [Chuột tìm ra bí mật của người lớn]
+- Không ai hiểu nổi bộ não của Chuột (part 2)
+- Chuột khiến bố mẹ không biết nên vui hay buồn (part 2)
+- Chuột khiến bố mẹ không biết nên vui hay buồn (Giải cứu hôn nhân bằng cách bán tivi)
+- Mẹ Trâm bất lực toàn tập (part 2) - Cú Sốc Tủy Sống Cá Mập
+- Nhật Ký Lầy Lội Của Chuột
+- [App Quản Lý Gia Đình 4.0 và Quyết Định Chuyển Sang Cục Gạch Của Bố]
+- [Lý Lẽ Trốn Việc Nhà Và Chữ Hiếu Của Bố Lương Cùng Bé Chuột]
+- [Bí Quyết Khen Vợ Mơ Hồ Và Kế Sách Tắt Đèn Của Bố Lương]
+- Bố Lương sửa vòi nước nhưng hỏng cả nhà tắm
+- [Bé Chuột Bán Bố Khởi Nghiệp Và Cú Thâu Tóm Của Mẹ Trâm]
+- [Bé Chuột Hack Két Sắt Và Thương Vụ Bán Cho Bà Nội]
+- [Bé Chuột Bóc Lột Sức Lao Động Của Bố Và Cú Quay Xe Cực Gắt]
+- [Bé Chuột Lật Mặt Mẹ Trâm Ăn Vụng Và Thương Vụ Lego Thế Kỷ]
+- [Bé Chuột Bán Bảo Hiểm Trốn Việc Nhà Cho Bố Và Cái Kết Bất Ngờ]
+- [Bé Chuột Đấu Giá Chăn Sofa Và Cú Thu Phí Cực Gắt Của Mẹ Trâm]
+- [Bé Chuột Lập Trạm Thu Phí Hành Lang Và Cú Trốn Vé Đi Vào Lòng Đất]
+- [Bé Chuột Thổi Bong Bóng Từ Ví Bố Lương Và Cú Phạt 500k Cực Gắt]
+- [Chuột bị điểm kém]
+- [Bé Chuột gắp thú bông trên mạng và cú bay màu năm trăm nghìn]
+- [Bé Chuột nghịch robot gắp thức ăn tự động và cái kết đắng lòng cho bố Lương]
+- [Bé Chuột mở lớp dạy bố Lương nghệ thuật đàm phán xin tiền và cú bán đứng bố lấy máy chơi game cực gắt]
+- [Bé Chuột làm vỡ bình hoa của mẹ Trâm và cú đấu giá thông tin lấy một triệu đồng từ bà nội]
+- [Triết lý tiết kiệm điện của bố Lương và cú phản biện kinh tế vĩ mô cực gắt của bé Nhím]
+- [Bé Chuột mở dịch vụ tuồn lậu thịt nướng hỗ trợ bố Lương ăn kiêng và cú bắt quả tang cực gắt từ mẹ Trâm]
+- [Bé Chuột Bấm Nhầm Nút Đăng Ký Trọn Đời Và Cái Kết Cực Đắng]
+- [Bà Nội Chỉnh Tỷ Lệ Gắp Thú Và Cú Bay Màu Tiền Tiêu Vặt Của Bé Chuột]
+- [Bố Lương Bị Con Trai Nẫng Tay Trên Con Gấu Bông Bản Giới Hạn]
+- [Hai Vợ Chồng Trốn Con Đi Du Lịch Phú Quốc Và Cú Troll Lego Cực Đắng]
+- [Bé Chuột Hack Bot Gắp Thú Và Cái Kết Phong Tỏa Tài Khoản]
+- [Bé Chuột Mang Giày Hiệu Của Bố Lương Làm Giải Thưởng Gắp Thú]
+- [Phí Dịch Vụ Bẻ Khóa Bot Của Bé Chuột]

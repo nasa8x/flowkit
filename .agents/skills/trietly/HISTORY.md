@@ -1,0 +1,139 @@
+# Lịch sử các chủ đề đã tạo
+- Lá rơi không vì gió cuốn, mà vì cây đã buông tay.
+- Nước càng trong càng không có cá, người càng xét nét càng cô độc.
+- Đừng cầu xin một cuộc đời dễ dàng, hãy cầu xin sức mạnh để chịu đựng giông bão.
+- Sự tĩnh lặng của ngọn núi trước bầy sói tru.
+- Kẻ thù lớn nhất không nằm ngoài gươm đao, mà nằm giữa hai vành tai.
+- Người ném bùn vào người khác, tay mình bẩn trước tiên.
+- Đóa sen nở giữa bùn lầy, không vì bùn mà bớt ngát hương.
+- Chạy thục mạng cả đời, cuối cùng lại quên mất mình đang đuổi theo cái gì.
+- Cái cốc rỗng mới có thể rót thêm trà.
+- Bức tranh hoàn mỹ nhất là bức tranh biết để lại khoảng trống.- Bóng trăng dưới nước có vớt cả đời cũng hoài công.
+- Mài gươm mười năm không màng danh lợi, rút gươm một lần định đoạt càn khôn.
+- Dòng sông không cự cãi với tảng đá, nó chọn cách chảy vòng qua.
+- Đừng sợ bóng tối bủa vây, hãy sợ ngọn đuốc trong tim mình đã tắt.
+- Rụng hết lá úa mùa đông, cây mới có sức đâm chồi mùa xuân.
+- Ném đá xuống giếng cạn, nghe tiếng vọng lại tưởng mình đã đo được độ sâu.
+- Càng bám chặt vào nhánh cây khô, càng run sợ trước gió mùa thu. Chịu buông tay, mới thấy mình có thể bay.
+- Cây tùng cắm rễ trên vách đá hứng chịu giông bão, không oán trách mà mượn sức gió để rễ cắm sâu hơn.
+- Sóng vỗ vào vách đá, vách đá không mòn mà sóng lại tan thành bọt trắng.
+- Cho đi một đóa hồng, bàn tay người tặng vẫn còn lưu lại hương thơm.
+- Con diều bay cao nhờ ngược gió, người trưởng thành nhờ gian truân.
+- Sự thật tàn nhẫn về bóng tối và ngọn lửa: Sự hoảng loạn tự thiêu rụi sinh lực.
+- Kẻ Trắng Tay Lại Có Cả Bầu Trời
+- Càng Cố Nắm Giữ Sương Mù, Bàn Tay Càng Lạnh Lẽo
+- Kẻ thắng cuộc cãi vã, lại đánh mất nhiều nhất
+- Nắm Tro Tàn Của Quá Khứ: Sự Thật Về Buông Bỏ
+- Khúc Gỗ Mục Nát Và Chấp Niệm Buông Bỏ
+- Càng Đi Tìm Chính Mình, Bạn Càng Dễ Lạc Lối
+- Càng Sợ Tổn Thương, Vết Thương Càng Lâu Lành
+- Càng Cố Làm Hài Lòng Thiên Hạ, Bạn Càng Trở Nên Vô Diện
+- Hòn Đá Nặng Nhất Không Nằm Ở Dưới Chân
+- Ánh Sáng Càng Chói, Cái Bóng Càng Lớn
+- Thanh Kiếm Chết Vì Rỉ Sét
+- Càng Trốn Tránh Cơn Mưa, Bạn Càng Ướt Đẫm
+- Ngọn Đèn Của Người Khác Không Thể Soi Sáng Đường Bạn Đi
+- Càng Muốn Sở Hữu, Bạn Càng Dễ Bị Chi Phối
+- Lời Khen Ngọt Ngào Là Liều Thuốc Độc Êm Ái Nhất
+- Càng Cố Tranh Biện, Bạn Càng Trắng Tay
+- Con Đường Dễ Dàng Chỉ Dẫn Đến Vực Sâu
+- Điểm Tựa Bình Yên Của Người Đàn Ông
+- Bản Lĩnh Đứng Lên Từ Hoang Tàn
+- Người Cầm Lái Giữa Giông Bão
+- Vết Thương Làm Nên Kiệt Tác
+- Còn Người Là Còn Tất Cả
+- Sự Hữu Hạn Của Những Cuộc Gặp Gỡ
+- Lòng Người Và Sự Tử Tế Tỉnh Táo (Hiện Đại)
+- Khi Bạn Không Có Tiền
+- Quà Tặng Cuộc Sống: Dừng Lại Để Bước Xa Hơn
+- Nhân Duyên Và Sự Chân Thành
+- Học Cách Buông Bỏ
+- Dựa Vào Chính Mình Để Chữa Lành
+- Im Lặng Và Buông Bỏ Quan Hệ Độc Hại
+- Nỗ Lực Mù Quáng Và Thời Thế Làm Giàu
+- Sự Thật Phũ Phàng: Tiền Bạc Hay Tình Yêu | Bối cảnh: Xe hơi sang trọng ban đêm, Căn hộ Penthouse tĩnh lặng
+- Động Lực Sinh Tồn Giữa Thế Giới Máy Móc | Bối cảnh: Cyberpunk mega-city, mưa neon, tàu siêu tốc, sân thượng
+- Sự Thật Tàn Nhẫn Về Nghịch Cảnh | Bối cảnh: Tranh màu nước (Mùa đông, mầm sen, uống trà, đỉnh núi)
+- Vượt Vũ Môn Trong Nghịch Cảnh | Bối cảnh: Tranh màu nước (Cá chép vượt thác, rừng tre bão tố)
+- Nghệ Thuật Khắc Kỷ: Tĩnh Tâm Giữa Giông Bão | Bối cảnh: Tranh màu nước (Cờ vây, Đình nghỉ mát, Hòn đá giữa dòng)
+- Lạc Lối Giữa Thành Phố | Bối cảnh: Giao lộ mưa, ly cafe đổ, hoàng hôn công viên
+- Người Vợ Tảo Tần | Bối cảnh: Căn hộ nhỏ đêm mưa, ly trà ấm, chiếc ô cũ tơi tả
+- Sự Thật Về Nhân Quả | Bối cảnh: Tranh màu nước (Gieo hạt, bão tố, cây đại thụ)
+- Chuyến Tàu Đêm Và Sự Bật Nhảy Dưới Đáy Vực | Bối cảnh: Tàu điện ngầm đêm khuya, ga sáng rực rỡ, bình minh thành phố
+- Mầm Cỏ Dại Xuyên Qua Bê Tông Tàn Nhẫn | Bối cảnh: Đường phố bê tông mưa bão, mầm cây dại, ánh nắng rực rỡ
+- Vòng Lặp Máy Giặt Và Sự Dằn Vặt Quá Khứ | Bối cảnh: Tiệm giặt sấy 24/7 ban đêm, lồng giặt quay, ánh đèn đường tĩnh lặng
+- Đạo Đức Kinh Nước: Sức Mạnh Uyển Chuyển | Bối cảnh: Phòng tập boxing ngầm, kiệt sức, nhìn ra cửa kính đẫm mưa thành phố neon
+- Thực Tại Phũ Phàng Của Người Trưởng Thành | Bối cảnh: Tranh màu nước (Thành phố hiện đại ban đêm, cầu vượt, sương mù, muôn ngàn ánh đèn)
+- Kỷ Luật Bản Thân Vượt Qua Lười Biếng | Bối cảnh: Giường ấm lúc 4h sáng, chạy bộ trong mưa lạnh, bình minh trên thành phố
+- Bước Khỏi Chuyến Tàu Đám Đông | Bối cảnh: Tàu điện ngầm đông đúc, ngột ngạt, bước ra sân ga rực rỡ ánh hoàng hôn
+- Bước Tới Bình Minh Xuyên Qua Đêm Tối | Bối cảnh: Cầu thang bộ tối tăm của tòa nhà cao tầng, tiến ra sân thượng đón bình minh | Camera: High angle -> Close-up -> Low angle -> Extreme Close-up -> Dolly-out -> Panning -> Dolly-in -> Wide shot
+- Đừng Cố Nhặt Lại Những Mảnh Vỡ Của Ngày Hôm Qua | Bối cảnh: Căn hộ chung cư tầng cao ban đêm, mưa ngoài cửa kính, ánh đèn neon | Camera: Extreme Close-up -> Low angle -> Dutch angle -> Tracking shot -> Slow Dolly-in -> High angle -> Wide shot -> Slow Dolly-out
+- Bí Mật Khổng Lồ Đằng Sau Những Chiến Thắng Nhỏ | Bối cảnh: Khu vườn Zen tĩnh lặng trên sân thượng tòa nhà chọc trời lúc bình minh đầy sương mù | Camera: Low angle -> Wide shot -> Extreme Close-up -> Slow Dolly-in -> Dutch angle -> Tracking shot -> Slow panning -> High angle
+- Đừng Trở Thành Ngọn Pháo Hoa Chóng Tàn | Bối cảnh: Đường phố vắng lặng giữa đêm mưa bão, ánh đèn đường và khung cửa sổ | Camera: High angle -> Extreme Close-up -> Dutch angle -> Slow panning -> Slow Dolly-in -> Low angle -> Tracking shot -> Wide shot
+- Sự Kiên Trì Bền Bỉ Có Thể Nghiền Nát Tài Năng | Bối cảnh: Nhà hát hiện đại lộng lẫy vắng lặng, cây đại dương cầm dưới ánh đèn pha lê | Camera: Slow Dolly-in -> Dutch angle -> High angle -> Extreme Close-up -> Low angle -> Tracking shot -> Wide shot -> Slow Dolly-out
+- Trí Tuệ Biết Ơn Bát Mì Trong Đêm Đông | Bối cảnh: Ban công căn hộ siêu sang tầng cao, đêm đông giá lạnh, nhìn xuống thành phố neon | Camera: High angle -> Extreme Close-up -> Dutch angle -> Slow panning -> Tracking shot -> Low angle -> Slow Dolly-out -> Slow Dolly-in -> Wide shot
+- Tuyệt Đối Không Được Nghèo | Bối cảnh: Tiệm mì vỉa hè đêm mưa, kính xe bus mờ sương, cầu cũ, ban công xanh, bình minh trên thành phố | Camera: Extreme Close-up -> Low angle -> High angle -> Slow Dolly-in -> Tracking shot -> Dutch angle -> Slow Dolly-out -> Slow panning -> Wide shot
+- Người Làm Vườn Già Và Hạt Giống Cuối Cùng | Bối cảnh: Ban công xanh giữa siêu đô thị hiện đại, mưa bão, shop hoa tươi, tuyết rơi lạnh giá, nắng mai | Camera: High angle -> Low angle -> Slow panning -> Extreme Close-up -> Dutch angle -> Slow Dolly-in -> Extreme Close-up -> Tracking shot -> Slow Dolly-out -> Wide shot
+- Đàn Ông Bản Lĩnh Khí Chất | Bối cảnh: Garage cơ khí đêm, phòng làm việc sang trọng, bàn cờ vua, thành phố neon | Camera: Slow panning -> Extreme Close-up -> Tracking shot -> Wide shot -> Low angle -> Slow Dolly-out -> High angle -> Slow Dolly-in
+- Tại Sao Cây Tre Im Lặng Suốt Nhiều Năm | Bối cảnh: Công trường ngầm đêm mưa, móng thép bê tông, ánh sáng trên phố xe cộ qua lại, bình minh toà tháp chọc trời | Camera: Extreme Close-up -> Slow Dolly-in -> Tracking shot -> Slow panning -> High angle -> Low angle -> Dutch angle -> Slow Dolly-out -> Wide shot
+- Người Thợ Đục Đá Và Nhát Búa Thứ 100 | Bối cảnh: Xưởng điêu khắc nghệ thuật loft studio, đá cẩm thạch, ánh đèn spotlight, bình minh ngập nắng | Camera: Wide shot -> High angle -> Extreme Close-up -> Slow panning -> Low angle -> Tracking shot -> Extreme Close-up -> Dutch angle -> Slow Dolly-out -> Slow Dolly-in
+- Vết Sẹo Trên Thân Cây | Bối cảnh: Công viên giữa thành phố hiện đại, thân cây cổ thụ đầy sẹo, ghế đá công viên, tổ chim, ánh nắng hoàng hôn | Camera: Extreme Close-up -> Low angle -> High angle -> Slow panning -> Slow Dolly-in -> Dutch angle -> Slow Dolly-out -> Tracking shot
+- Đừng Để Quá Muộn Mới Biết Trân Trọng | Bối cảnh: Quán cafe tối giản sang trọng trong chiều mưa lớn, nhìn ra ngã tư, tương phản với người lao động nghèo nhặt bánh mì cho chó | Camera: Slow Dolly-out -> Wide shot -> Tracking shot -> Extreme Close-up -> High angle -> Low angle -> Slow panning -> Slow Dolly-in
+- Sự Thật Về Kẻ Cô Đơn | Bối cảnh: Trạm xe buýt vắng vẻ lúc rạng sáng, sương mù dày đặc | Camera: High angle -> Extreme Close-up -> Dutch angle -> Slow panning -> Slow Dolly-out -> Tracking shot -> Low angle -> Wide shot
+- Chậm Lại Một Chút Có Sao Không? | Bối cảnh: Tiệm sửa đồng hồ cổ kính lọt thỏm giữa thành phố hiện đại mưa bão | Camera: Slow Dolly-in -> Wide shot -> Extreme Close-up -> Low angle -> High angle -> Tracking shot -> Slow panning -> Dutch angle
+- Trái Ngọt Cho Người Nỗ Lực | Bối cảnh: Studio gốm sứ nghệ thuật, thợ gốm nhào nặn đất sét, lò nung rực lửa, thành phẩm hoàn mỹ | Camera: Tracking shot -> Extreme Close-up -> Slow Dolly-out -> High angle -> Slow panning -> Low angle -> Wide shot -> Slow Dolly-in
+- Đừng Cố Kiểm Soát Giông Bão | Bối cảnh: Văn phòng trên cao giữa tâm bão, tách trà ấm | Camera: High angle -> Slow Dolly-in -> Dutch angle -> Extreme Close-up -> Tracking shot -> Close-up shot -> Low angle -> Wide shot -> Slow Dolly-out
+- Bạn Đã Bỏ Quên Chính Mình Bao Lâu Rồi? | Bối cảnh: Studio nghệ thuật tĩnh lặng buổi hoàng hôn, sửa ly vỡ (Kintsugi), chậu cây héo đón nắng | Camera: Close-up shot -> Tracking shot -> High angle -> Slow Dolly-in -> Extreme Close-up -> Low angle -> Slow panning -> Wide shot -> Slow Dolly-out
+- Đời người ngắn lắm, đừng sống hộ cảm xúc của người khác | Bối cảnh: Hậu trường thời trang hỗn loạn, đường phố mưa, cửa hàng tiện lợi 24/7 đêm khuya | Camera: Slow panning -> High angle shot -> Tracking shot -> Extreme Close-up shot -> Slow Dolly-out -> Low angle shot -> Dutch angle -> Wide shot
+- Người khôn không tranh, người dại luôn muốn thắng | Bối cảnh: Võ đường Kendo truyền thống trên tầng cao siêu đô thị hiện đại | Camera: Extreme Close-up -> Slow panning -> Low angle -> Slow Dolly-out -> Tracking shot -> High angle -> Dutch angle -> Wide shot
+- Khoảng Trống Của Sự Thỏa Hiệp | Bối cảnh: Quán ăn đêm muộn ở góc phố hiện đại, mưa rả rích | Camera: Low angle -> Tracking shot -> Slow Dolly-in -> High angle -> Wide shot -> Extreme Close-up -> Slow panning -> Slow Dolly-out
+- Có những mất mát là học phí của sự trưởng thành | Bối cảnh: Ban công chung cư ngập nắng, nhà bếp hiện đại, ngã tư đường phố | Camera: High angle -> Extreme Close-up -> Slow Dolly-out -> Dutch angle -> Tracking shot -> Low angle -> Slow panning -> Wide shot
+- Thứ đắt nhất trong đời không phải tiền bạc mà là thời gian | Bối cảnh: Sân bay quốc tế hiện đại lúc bình minh, kính trong suốt khổng lồ, máy bay cất cánh, dòng người hối hả | Camera: Wide shot -> High angle shot -> Extreme Close-up shot -> Slow panning -> Tracking shot -> Low angle shot -> Slow Dolly-out -> Slow Dolly-in
+- Bài học đắt giá nhất không trường lớp nào dạy bạn | Bối cảnh: Quán ăn đêm mưa, tàu điện ngầm, cửa hàng tiện lợi, bình minh thành phố | Camera: Slow Dolly-in -> Dutch angle -> Extreme Close-up shot -> High angle shot -> Tracking shot -> Low angle shot -> Slow panning -> Wide shot
+- Đừng đánh giá một người khi chưa đi qua những gì họ đã trải qua | Bối cảnh: Nhà ga tàu điện trên cao đêm mưa, vũng nước, cầu thang sắt, khu chung cư cũ | Camera: Close-up shot -> Slow Dolly-in -> High angle shot -> Tracking shot -> Extreme Close-up shot -> Low angle shot -> Slow panning -> Dutch angle -> Wide shot
+
+- Đến tuổi 40 mới hiểu điều này thì đã quá muộn | Bối cảnh: Căn hộ sang trọng đêm mưa, ngã tư vắng, bình minh | Camera: Low angle -> Slow Dolly-in -> Close-up -> Slow Dolly-out -> Extreme Close-up -> High angle -> Dutch angle -> Tracking shot
+- Càng đọc càng thấm, càng ngẫm càng đau | Bối cảnh: Thư viện hiện đại rộng lớn giữa đêm mưa bão, tĩnh lặng và cô độc | Camera: High angle -> Slow panning -> Extreme Close-up -> Tracking shot -> Low angle -> Slow Dolly-out -> Dutch angle -> Wide shot
+- Có một sự thật về lòng người mà ai cũng nên biết | Bối cảnh: Quán bar jazz tĩnh lặng lúc 2h sáng, mưa rơi ngoài cửa kính, ly rượu vỡ, bình minh | Camera: Slow Dolly-in -> Extreme Close-up -> Low angle -> Tracking shot -> High angle -> Dutch angle -> Slow panning -> Close-up shot -> Wide shot
+- Tại sao người hiền lành thường chịu thiệt? | Bối cảnh: Văn phòng làm việc ban đêm, Căn hộ chung cư, Chậu xương rồng, Ngã tư mưa bão, Trạm xe buýt, Sân thượng bình minh | Camera: Slow Dolly-in -> Low angle -> Dutch angle -> Extreme Close-up -> Tracking shot -> High angle -> Slow Dolly-out -> Close-up shot -> Wide shot
+- Khi mất đi rồi, bạn mới hiểu giá trị của điều này | Bối cảnh: Phòng bệnh hoàng hôn, Bàn ăn vắng lặng, Bàn làm việc đêm khuya, Ga tàu đông đúc, Ghế đá công viên mùa thu, Gương phòng tắm mờ sương, Ban công sau mưa, Sân thượng bình minh | Camera: High angle -> Slow panning -> Close-up shot -> Tracking shot -> Slow Dolly-in -> Extreme Close-up -> Low angle -> Wide shot
+- Đừng để đến lúc nằm viện mới học cách yêu bản thân | Bối cảnh: Bàn làm việc ban đêm, Bệnh viện đêm mưa, Bếp ấm áp, Công viên xanh, Bầu trời trong vắt | Camera: High angle shot -> Tracking shot -> Extreme Close-up shot -> Close-up shot -> Slow Dolly-in -> Dutch angle -> Low angle shot -> Slow panning
+- Tiền có thể kiếm lại, thời gian thì không | Bối cảnh: Bàn làm việc công nghệ, Ngã tư mưa, Cửa sổ chung cư, Hành lang văn phòng, Trạm xe buýt đêm, Quán cafe sáng, Cây cổ thụ giữa bê tông, Sân thượng hoàng hôn | Camera: Extreme Close-up -> Slow panning -> High angle -> Tracking shot -> Close-up shot -> Low angle -> Slow Dolly-in -> Wide shot
+- Một đời người chỉ cần làm tốt 3 điều này | Bối cảnh: Cửa hàng sách cũ ban đêm | Camera: Wide shot -> Low angle -> Extreme Close-up -> Dutch angle -> Slow Dolly-in -> Slow panning -> High angle -> Tracking shot
+- Có những người xuất hiện để dạy ta một bài học | Bối cảnh: Thư viện ngày mưa, Ngăn kéo bàn làm việc, Giao lộ hoàng hôn, Bàn làm việc vỡ cốc, Gương ô tô nhòe, Thềm nhà ướt, Trạm tàu đêm, Hoàng hôn sau mưa | Camera: Slow Dolly-out -> Extreme Close-up -> Tracking shot -> Dutch angle -> High angle -> Slow Dolly-in -> Close-up shot -> Wide shot
+- 90% người trẻ đang mắc sai lầm này mà không biết | Bối cảnh: Phòng ngủ tối, Bàn làm việc ngổn ngang, Cửa sổ mưa, Tàu điện ngầm, Căn hộ nhỏ, Vỉa hè nứt nẻ, Thành phố lúc bình minh, Bậu cửa sổ ấm áp | Camera: Slow Dolly-out -> Dutch angle -> Tracking shot -> Extreme Close-up -> Low angle -> High angle -> Close-up shot -> Slow panning
+- Trưởng thành là khi bạn ngừng đòi hỏi cuộc đời công bằng | Bối cảnh: Chuyến phà đêm muộn, khoang phà vắng, bến cảng sương mù, chợ cá rạng sáng, quán trà nóng, ánh bình minh | Camera: Slow Dolly-in -> Dutch angle -> High angle -> Extreme Close-up -> Tracking shot -> Slow Dolly-out -> Low angle -> Slow panning
+- Cuộc sống sẽ nhẹ nhàng hơn khi bạn ngừng so sánh | Bối cảnh: Cửa hàng đồ cổ, vũng nước sau mưa, toan vẽ nghệ thuật, ngã tư nhìn từ trên cao, chậu sen đá cửa sổ, mái ngói chú mèo sưởi nắng, bầu trời qua tán cây, tách trà bốc khói | Camera: Slow Dolly-out -> Dutch angle -> Extreme Close-up shot -> High angle shot -> Slow Dolly-in -> Tracking shot -> Low angle shot -> Wide shot
+- Trưởng thành là khi bạn ngừng đòi hỏi cuộc đời công bằng (part 2) | Bối cảnh: Quán cafe, Bàn kính, Giao lộ mưa, Trạm xe buýt, Bàn làm việc, Vỉa hè, Tàu điện ngầm, Sân thượng | Camera: Slow Dolly-out -> Low angle shot -> Dutch angle -> Slow Dolly-in -> High angle shot -> Extreme Close-up shot -> Tracking shot -> Slow panning
+- Người thành công đều hiểu một quy luật đơn giản này | Bối cảnh: Ban công chung cư cao tầng trời mưa, Cây non đâm chồi, Rễ cây sâu trong lòng đất, Bàn làm việc, Ánh hoàng hôn thành phố | Camera: Wide shot -> Extreme Close-up -> Low angle -> High angle -> Slow Dolly-in -> Dutch angle -> Tracking shot -> Slow Dolly-out
+- Có những người xuất hiện để dạy ta một bài học (part 2) | Bối cảnh: Phòng triển lãm nghệ thuật hiện đại vắng người, khung cảnh thành phố hoàng hôn | Camera: Wide shot -> Tracking shot -> Slow Dolly-in -> Low angle shot -> Close-up shot -> High angle shot -> Slow Dolly-out -> Extreme Close-up
+- Cuộc sống sẽ nhẹ nhàng hơn khi bạn ngừng so sánh (part 2) | Bối cảnh: Siêu thị hiện đại 24/7 ban đêm, xe đẩy hàng hóa | Camera: High angle shot -> Slow panning -> Extreme Close-up -> Low angle shot -> Tracking shot -> Slow Dolly-in -> Wide shot -> Dutch angle -> Slow Dolly-out
+- Đừng cố làm hài lòng người khác | Bối cảnh: Phòng thay đồ, Đường mưa, Lối thoát hiểm, Quán bar, Sân thượng | Camera: Slow Dolly-in -> Dutch angle -> Wide shot -> Extreme Close-up -> High angle -> Slow Dolly-out -> Tracking shot -> Low angle
+- Cú Cúi Đầu Của Người Trưởng Thành | Bối cảnh: Bãi đỗ xe ngầm, Thang máy kính, Phòng tắm hiện đại, Ban công sáng sớm | Camera: Wide shot -> Tracking shot -> Extreme Close-up shot -> High angle shot -> Low angle shot -> Slow Dolly-in -> Dutch angle -> Slow Dolly-out
+- Sự Tĩnh Lặng Của Kẻ Mạnh | Bối cảnh: Bảo tàng Nghệ thuật Hiện đại trong chiều mưa bão | Camera: Low angle shot -> Slow Dolly-in -> Slow panning -> Extreme Close-up shot -> Dutch angle -> High angle shot -> Tracking shot -> Close-up shot -> Wide shot
+- Câu Chuyện Ông Lão Bán Vé Số | Bối cảnh: Quán nhậu vỉa hè ồn ào và hầm đi bộ tĩnh lặng | Camera: High angle shot -> Slow panning -> Low angle shot -> Extreme Close-up shot -> Tracking shot -> Slow Dolly-out -> Dutch angle -> Wide shot
+- Sự Thật Về Tự Do Của Người Trưởng Thành | Bối cảnh: Tàu điện ngầm sương mù, ghế trống, ánh đèn đường tĩnh lặng | Camera: Slow Dolly-in -> Dutch angle -> High angle shot -> Tracking shot -> Close-up shot -> Extreme Close-up shot -> Slow Dolly-out -> Low angle shot -> Wide shot
+- Viên Đá Lót Đường Hay Tảng Đá Chắn Lối | Bối cảnh: Công trường xây dựng bỏ hoang trong mưa, vũng nước phản chiếu, hoàng hôn rạng rỡ | Camera: Wide shot -> Low angle shot -> Slow panning -> Extreme Close-up shot -> Tracking shot -> High angle shot -> Slow Dolly-in -> Close-up shot
+- Chiếc Cốc Đầy Và Những Nỗi Đau Quá Hạn | Bối cảnh: Tiệm giặt sấy ban đêm, máy giặt quay tròn, đèn huỳnh quang nhấp nháy, tiếng mưa rơi | Camera: High angle shot -> Slow Dolly-out -> Dutch angle -> Extreme Close-up shot -> Tracking shot -> Low angle shot -> Slow panning -> Slow Dolly-in -> Wide shot
+- Bản Đồ Của Kẻ Lạc Lối | Bối cảnh: Giao lộ Shibuya mưa đông đúc, quán cafe tĩnh lặng trên cao nhìn xuống, biển neon | Camera: Extreme Close-up shot -> Low angle shot -> High angle shot -> Slow panning -> Tracking shot -> Slow Dolly-out -> Dutch angle -> Slow Dolly-in -> Close-up shot -> Wide shot
+- Sự Thật Về Tự Do | Bối cảnh: Văn phòng trống rỗng ban đêm, thẻ nhân viên trên mặt bàn kính, thang máy bằng kính, quảng trường tĩnh lặng giữa đêm | Camera: Tracking shot -> Extreme Close-up shot -> High angle shot -> Slow Dolly-out -> Low angle shot -> Slow Dolly-in -> Dutch angle -> Wide shot
+- Viên Đá Lót Đường | Bối cảnh: Xưởng điêu khắc bừa bộn, tượng cẩm thạch hoàn mỹ, đường đá lót ướt át dưới cơn bão, ánh bình minh | Camera: Slow Dolly-in -> Extreme Close-up shot -> Tracking shot -> Low angle shot -> Slow panning -> Dutch angle -> High angle shot -> Slow Dolly-out -> Wide shot
+- Cú Cúi Đầu Của Người Trưởng Thành (part 2) | Bối cảnh: Cúi nhặt tài liệu ở ga tàu, tiệm ramen đêm mưa, bầu trời thành phố sáng rực | Camera: High angle shot -> Tracking shot -> Extreme Close-up shot -> Slow Dolly-in -> Low angle shot -> Slow Dolly-out -> Slow panning -> Wide shot
+- 90% người trẻ mắc sai lầm này | Bối cảnh: Căn phòng tối với màn hình điện thoại, bàn làm việc lộn xộn, ngã tư Shibuya đông đúc, ban công chung cư lúc 5h sáng | Camera: Tracking shot -> Slow Dolly-in -> Dutch angle -> Extreme Close-up shot -> Low angle shot -> High angle shot -> Slow Dolly-out -> Wide shot
+- Một phút suy ngẫm, một đời thay đổi | Bối cảnh: Cầu đi bộ trên cao, mặt nước phẳng lặng, phố nhỏ ngợp ivy, tiệm sách cũ ấm áp, đồng hồ quả quýt, ghế đá công viên lúc mây tan, bàn ban công với tách trà, thềm đá dẫn lên sân thượng, bình minh huy hoàng phủ lên thành phố | Camera: Low angle shot -> Extreme Close-up shot -> Slow panning -> High angle shot -> Slow Dolly-in -> Tracking shot -> Dutch angle -> Close-up shot -> Wide shot
+- Bản Nâng Cấp Từ Đớn Đau: Cánh Tay Trí Tuệ | Bối cảnh: Sân bóng rổ ga tàu lúc hoàng hôn, ga tàu đêm tối, phòng làm việc tối giản, sân bóng ngày mưa bão, phòng ngủ đêm ấm áp, sân bóng bình minh rực nắng, sân bóng chiều tà ấm áp, sân bóng bầu trời sao đêm | Camera: Wide shot -> Slow Dolly-in -> High angle shot -> Dutch angle -> Extreme Close-up shot -> Slow panning -> Close-up shot -> Low angle shot
+- Bức Tường Niềm Tin: Phá Vỡ Lời Nguyền Thế Hệ | Bối cảnh: Phòng khách truyền thống ấm cúng, văn phòng kế toán lạnh lẽo, gác xép tối tăm, rương gỗ cổ kính, gác xép ánh chiều tà, phòng ngủ ban đêm, triển lãm tranh hiện đại, triển lãm tranh xe lăn, xưởng vẽ ngập nắng mai | Camera: High angle shot -> Dutch angle -> Tracking shot -> Close-up shot -> Slow Dolly-in -> Low angle shot -> Wide shot -> Slow Dolly-out -> Slow panning
+- CHIẾC HUY CHƯƠNG CŨ | Bối cảnh: Sân vận động mưa, chung cư vắng, phòng bệnh, bảo tàng, sân cỏ đầy nắng | Camera: Low angle -> Slow Dolly-in -> Close-up -> Slow panning -> High angle -> Extreme Close-up -> Dutch angle -> Tracking -> Slow Dolly-out -> Low angle -> Slow Dolly-in -> Wide shot
+- ĐẠO THUẬN TỰ NHIÊN | Bối cảnh: Chùa sương mù, phòng thiền tối, bếp sập đêm bão, bếp lửa ấm, vườn cây, thung lũng bình minh | Camera: High angle -> Slow Dolly-out -> Dutch angle -> Extreme Close-up -> Close-up -> Tracking -> Low angle -> Slow panning -> Slow Dolly-in -> Close-up -> Wide shot
+- TÍCH THIỆN VÔ DANH | Bối cảnh: Cầu bê tông, nhà bằng khen, cửa mưa giông, veranda mưa nhỏ, phòng tối, quảng trường gạo, phòng gác tranh, đường sương mù, trường học rực nắng, nhà ấm áp, cánh đồng cây đại thụ | Camera: Low angle -> Slow Dolly-in -> High angle -> Close-up -> Extreme Close-up -> Slow panning -> Slow Dolly-out -> Dutch angle -> Low angle -> Slow Dolly-in -> Slow panning
+- CHIẾC GƯƠNG CỦA NGƯỜI QUÂN TỬ | Bối cảnh: Lễ tốt nghiệp đại học, văn phòng sang trọng, phố mưa ướt át, quán trà đạo tĩnh lặng, hành lang gỗ ngập nắng, phòng họp kính, ban công chung cư đêm, đồi bồ công anh bình minh | Camera: Tracking shot -> Low angle shot -> High angle shot -> Slow Dolly-out -> Close-up shot -> Extreme Close-up shot -> Slow panning -> Slow Dolly-in -> Wide shot
+- BỨC THƯ KHÔNG TÊN | Bối cảnh: Đêm tiệc từ thiện, phòng khách rợp bằng khen, quán cafe mưa, phòng bệnh viện đêm, gương kính phản chiếu, văn phòng tĩnh lặng, con hẻm mưa, phòng khách rực nắng, bàn làm việc với sổ tay, hoa sen trên hồ tĩnh lặng | Camera: Dutch angle -> Slow panning -> Tracking shot -> High angle shot -> Extreme Close-up shot -> Slow Dolly-in -> Wide shot -> Close-up shot -> Slow Dolly-out -> Tracking shot -> Wide shot
+- "Sếp lớn" và cây xanh trong phòng họp | Bối cảnh: Phòng họp kính lớn lạnh lẽo, chậu cây úa góc tối, cubicle máy tính ánh xanh, bậu cửa sổ ngập nắng vàng, văn phòng ấm áp | Camera: Low angle shot -> Extreme Close-up shot -> Slow Dolly-in -> Tracking shot -> High angle shot -> Close-up shot -> Dutch angle -> Slow Dolly-out
+- Căn phòng không có gương | Bối cảnh: Phòng trang điểm lấp lánh gương, phòng thiền tatami trống, hiên gỗ chiều mưa, phòng thiền nắng chiều, vườn thiền xanh mướt, hiên gỗ rực nắng bình minh, thung lũng sương mù | Camera: High angle shot -> Slow Dolly-out -> Close-up shot -> Slow Dolly-in -> Tracking shot -> Low angle shot -> Extreme Close-up shot -> Wide shot
+- Ảo Vọng Kiểm Soát Và Chiếc Càng Gắp Lỏng Lẻo Của Cuộc Đời | Bối cảnh: Arcade game center neon rực rỡ buổi tối | Camera: Low angle shot -> Slow Dolly-in -> Dutch angle -> Extreme Close-up shot -> High angle shot -> Slow Dolly-out -> Tracking shot -> Wide shot
+- Cố Chấp Níu Kéo Và Chiếc Càng Gắp Lỏng Lẻo Của Tình Yêu | Bối cảnh: Căn hộ chung cư đêm mưa nhìn ra thành phố | Camera: Wide shot -> Dutch angle -> Low angle shot -> Tracking shot -> Extreme Close-up shot -> High angle shot -> Slow Dolly-in -> Slow Dolly-out
+- Ảo Mộng Làm Giàu Nhanh Và Cú Vấp Nhân Quả Thực Tế | Bối cảnh: Căn gác mái nhỏ yên tĩnh hoàng hôn | Camera: Slow Dolly-in -> Low angle shot -> High angle shot -> Tracking shot -> Dutch angle -> Extreme Close-up shot -> Slow panning -> Wide shot
+- Bản Lĩnh May Rủi Và Chiếc Càng Gắp Số Phận | Bối cảnh: Trạm dừng xe buýt vắng lặng dưới ánh đèn vàng mờ sương đêm | Camera: Dutch angle -> Slow Dolly-out -> Low angle shot -> Extreme Close-up shot -> Tracking shot -> High angle shot -> Slow Dolly-in -> Wide shot
+- Bản Lĩnh Buông Bỏ Và Chiếc Càng Gắp Cuộc Đời | Bối cảnh: Trạm ga tàu điện ngầm vắng lặng đêm mưa neon | Camera: Wide shot -> Close-up shot -> Dutch angle -> Slow Dolly-in -> Tracking shot -> Low angle shot -> Extreme Close-up shot -> Slow Dolly-out
+- Bẫy Chiêu Dụ Từ Những Lượt Chơi Miễn Phí Của Cuộc Đời | Bối cảnh: Quán cà phê vắng lặng ban đêm sương mù | Camera: Close-up shot -> Tracking shot -> Low angle shot -> Dutch angle -> Slow Dolly-in -> High angle shot -> Extreme Close-up shot -> Slow Dolly-out
+- Ảo Mộng Về "Lượt Chơi Cuối Cùng" Và Bài Học Điểm Dừng | Bối cảnh: Văn phòng làm việc vắng lặng nửa đêm | Camera: Dutch angle -> Slow Dolly-out -> Close-up shot -> Tracking shot -> Low angle shot -> Slow Dolly-in -> High angle shot -> Extreme Close-up shot

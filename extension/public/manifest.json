@@ -1,0 +1,53 @@
+{
+	"manifest_version": 3,
+	"name": "Video Flow",
+	"version": "1.0.1",
+	"description": "Local agent bridge for Google Flow API — captures tokens, solves reCAPTCHA, proxies API calls",
+	"key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAsRM0U8xYHRZmbjTcYvLRhkORXQVrOSpCVwYAGAsyrasnfjdqqpeyEtHLViIOpMRiv1ocNbAP5TURHbEqdcTm7C1hSiu9g21Nw4PyoFX0k6JvUxigkglMI18fJEfnXq4jWj6J0WV+o5ntLcd911xHInq8oA0D5zPXz+mHv2DP51j/Xs/hZOka6/1V/md7grjIBoiMHKnky9VXmu0QpkXAwiwQWgm7Ppd4hORqq+W57PM7x9kwpWKsXrZD0NJK+q/lEgXrv80LzjaKlcnDhfpwFl0IlzxbowyGg8tDSnRwTxdYSBvywI5bWNEXwFF19R7j3pVTv5sQYtZ/Tv/gdPU2IQIDAQAB",
+	"icons": { "128": "icons/128.png" },
+	"action": { "default_title": "Open Side Panel" },
+	"background": { "service_worker": "background.js" },
+	"content_scripts": [
+		{
+			"js": ["injected.js"],
+			"matches": ["https://labs.google/*"],
+			"run_at": "document_start",
+			"world": "MAIN"
+		},
+		{
+			"matches": ["https://labs.google/*"],
+			"js": ["content.js"],
+			"run_at": "document_start"
+		}
+	],
+	"side_panel": {
+		"default_path": "index.html"
+	},
+	"declarative_net_request": {
+		"rule_resources": [
+			{ "id": "ruleset1", "enabled": true, "path": "rules.json" }
+		]
+	},
+	"web_accessible_resources": [
+		{ "resources": ["injected.js"], "matches": ["https://labs.google/*"] }
+	],
+	"externally_connectable": {
+		"matches": ["*://labs.google/*", "*://aisandbox-pa.googleapis.com/*"]
+	},
+	"permissions": [
+		"sidePanel",
+		"storage",
+		"power",
+		"alarms",
+		"tabs",
+		"webRequest",
+		"scripting",
+		"declarativeNetRequest"
+	],
+	"host_permissions": [
+		"https://labs.google/*",
+		"https://aisandbox-pa.googleapis.com/*",
+		"http://127.0.0.1:8688/*",
+		"ws://127.0.0.1:8688/*"
+	]
+}
